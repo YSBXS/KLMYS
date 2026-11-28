@@ -1,6 +1,176 @@
 {
-	"notice": "最新分享〡2026.11.18上新\nPG本地包 v20261118-1000\nAIBOX v0.1.54\n蚂蚁影视 v2.0.6\n影视仓手机版 v3.3.9\n影视仓电视版 v6.2.9\n默影视 v5.6.0-beta-202611181421\n白盒 v20261118-1218\nXMBOX v3.2.0\n唐三影视 v5.8.9\nNewBox v2.1.8\nAudioVideoBox v1.4.0\niBox v2.5.1_5\n短剧之家TV版 v4.6.48-136\n短剧之家手机版 v4.6.23-192\n前往应用中心即可下载",
+	"notice": "最新分享〡2026.11.28上新\nAIBOX v0.1.57\nAI字幕影视 v6.6.0 (1536)\nHGTV v1.4.0\nJetStream v195\nMisaTV v1.4.0\nTVboxOSC v3.1.2\nWebTV v5.17.4\nZ影视 v1.7.32\ni短剧 v1.6.41-android\nmyBV valpha-r1185\nmyDV v2.4.51\nmyHotpot v1.1.36\nmyMusic v1.1.93\nmytv v3.0.0.245\n唐三影视 v5.9.0\n唐三影视模块 v2026.11.25\n小果影视 v2.0.4-116\n潇洒本地包+潇洒本地仓 v2026.11.27.2\n短剧之家TV版 vtv-app-v4.6.68-171-beta\n短剧之家手机版 v4.6.107-286\n短剧之家电脑版 vpc-app-v4.5.51-191-beta\n短剧之家苹果手机版 v4.6.108-287\n短剧之家苹果电视版 v1.1.25-30-beta\n糖葫芦影视 v1.0.0-2026.11.28.0855\n红果TV v0.16.20\n红果短剧 v0.8.2\n红果短剧iOS v0.1.33\n落雪音乐手机版 v1.9.2\n阅读 v3.26.11100743\n阅读鸿蒙版 v3.26.110301\n阿圈短剧 v1.12.33\n黑盒 v20260227-1116\n默影视 v5.6.0-beta-202611280015\n前往应用中心即可下载",
 	"data": [
+		{
+			"name": "2026.11.28分享",
+			"list": [
+				{
+					"name": "AIBOX",
+					"version": "0.1.57",
+					"url": "https://drive.uc.cn/s/2a2f96ee70684"
+				},
+				{
+					"name": "AI字幕影视",
+					"version": "6.6.0 (1536)",
+					"url": "https://drive.uc.cn/s/463306cc58e94"
+				},
+				{
+					"name": "HGTV",
+					"version": "1.4.0",
+					"url": "https://drive.uc.cn/s/1b94b2354cd54"
+				},
+				{
+					"name": "JetStream",
+					"version": "195",
+					"url": "https://drive.uc.cn/s/27c04f513f504"
+				},
+				{
+					"name": "MisaTV",
+					"version": "1.4.0",
+					"url": "https://drive.uc.cn/s/843f352b10ec4"
+				},
+				{
+					"name": "TVboxOSC",
+					"version": "3.1.2",
+					"url": "https://drive.uc.cn/s/24d448244d9d4"
+				},
+				{
+					"name": "WebTV",
+					"version": "5.17.4",
+					"url": "https://drive.uc.cn/s/055b7ea4d4844"
+				},
+				{
+					"name": "Z影视",
+					"version": "1.7.32",
+					"url": "https://drive.uc.cn/s/37cfd2236b864"
+				},
+				{
+					"name": "i短剧",
+					"version": "1.6.41-android",
+					"url": "https://drive.uc.cn/s/179d0053ff0d4"
+				},
+				{
+					"name": "myBV",
+					"version": "alpha-r1185",
+					"url": "https://drive.uc.cn/s/502ef036cb5a4"
+				},
+				{
+					"name": "myDV",
+					"version": "2.4.51",
+					"url": "https://drive.uc.cn/s/f201cf24737d4"
+				},
+				{
+					"name": "myHotpot",
+					"version": "1.1.36",
+					"url": "https://drive.uc.cn/s/46ce391cd0954"
+				},
+				{
+					"name": "myMusic",
+					"version": "1.1.93",
+					"url": "https://drive.uc.cn/s/7dde8df730774"
+				},
+				{
+					"name": "mytv",
+					"version": "3.0.0.245",
+					"url": "https://drive.uc.cn/s/c8930eb400414"
+				},
+				{
+					"name": "唐三影视",
+					"version": "5.9.0",
+					"url": "https://drive.uc.cn/s/420beeceaf174"
+				},
+				{
+					"name": "唐三影视模块",
+					"version": "2026.11.25",
+					"url": "https://drive.uc.cn/s/6d97b4ca08014"
+				},
+				{
+					"name": "小果影视",
+					"version": "2.0.4-116",
+					"url": "https://drive.uc.cn/s/551ee91e09434"
+				},
+				{
+					"name": "潇洒本地包+潇洒本地仓",
+					"version": "2026.11.27.2",
+					"url": "https://drive.uc.cn/s/5a231e9216734"
+				},
+				{
+					"name": "短剧之家TV版",
+					"version": "tv-app-v4.6.68-171-beta",
+					"url": "https://drive.uc.cn/s/571b7f4c284e4"
+				},
+				{
+					"name": "短剧之家手机版",
+					"version": "4.6.107-286",
+					"url": "https://drive.uc.cn/s/fd916899616a4"
+				},
+				{
+					"name": "短剧之家电脑版",
+					"version": "pc-app-v4.5.51-191-beta",
+					"url": "https://drive.uc.cn/s/9e5d8751efc74"
+				},
+				{
+					"name": "短剧之家苹果手机版",
+					"version": "4.6.108-287",
+					"url": "https://drive.uc.cn/s/fb66c175ac344"
+				},
+				{
+					"name": "短剧之家苹果电视版",
+					"version": "1.1.25-30-beta",
+					"url": "https://drive.uc.cn/s/447145ac3f314"
+				},
+				{
+					"name": "糖葫芦影视",
+					"version": "1.0.0-2026.11.28.0855",
+					"url": "https://drive.uc.cn/s/f09eb7bb8a0d4"
+				},
+				{
+					"name": "红果TV",
+					"version": "0.16.20",
+					"url": "https://drive.uc.cn/s/233c5b7a0ce14"
+				},
+				{
+					"name": "红果短剧",
+					"version": "0.8.2",
+					"url": "https://drive.uc.cn/s/5d87811979f54"
+				},
+				{
+					"name": "红果短剧iOS",
+					"version": "0.1.33",
+					"url": "https://drive.uc.cn/s/74808ac86c074"
+				},
+				{
+					"name": "落雪音乐手机版",
+					"version": "1.9.2",
+					"url": "https://drive.uc.cn/s/b2d1c0264b074"
+				},
+				{
+					"name": "阅读",
+					"version": "3.26.11100743",
+					"url": "https://drive.uc.cn/s/778831ba70964"
+				},
+				{
+					"name": "阅读鸿蒙版",
+					"version": "3.26.110301",
+					"url": "https://drive.uc.cn/s/c260987e24634"
+				},
+				{
+					"name": "阿圈短剧",
+					"version": "1.12.33",
+					"url": "https://drive.uc.cn/s/5b349f6412f44"
+				},
+				{
+					"name": "黑盒",
+					"version": "20260227-1116",
+					"url": "https://drive.uc.cn/s/7ba177ccde724"
+				},
+				{
+					"name": "默影视",
+					"version": "5.6.0-beta-202611280015",
+					"url": "https://drive.uc.cn/s/676833f2b2c64"
+				}
+			]
+		},
 		{
 			"name": "2026.11.18分享",
 			"list": [
