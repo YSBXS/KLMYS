@@ -1,0 +1,11 @@
+{
+  "title": "重要公告",
+  "msg": "本版本已停止使用，请前往群内获取新版本。",
+  "date": "20261224000000",
+  "expire": "20261231235959",
+  "force": true,
+  "countdown": 10,
+  "urls": [
+    { "text": "查看详情", "url": "https://example.com" }
+  ]
+}
