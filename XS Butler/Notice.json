@@ -1,10 +1,9 @@
 {
-  "title": "重要公告",
-  "msg": "本版本已停止使用，请前往群内获取新版本。",
+  "title": "测试公告",
+  "msg": "这是一条普通公告，点击下方按钮即可关闭。",
   "date": "20261224000000",
   "expire": "20261231235959",
-  "force": true,
-  "countdown": 10,
+  "force": false,
   "urls": [
     { "text": "查看详情", "url": "https://example.com" }
   ]
