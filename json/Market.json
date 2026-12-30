@@ -1,9 +1,14 @@
 {
-	"notice": "最新分享〡2026.12.30上新\n流影 v7.1.2\nXS Butler v1.3.8\n前往应用中心即可下载",
+	"notice": "最新分享〡2026.12.30上新\n流影TV v4.0.3\n流影 v7.1.2\nXS Butler v1.3.8\n前往应用中心即可下载",
 	"data": [
 		{
 			"name": "2026.12.30分享",
 			"list": [
+				{
+					"name": "流影TV",
+					"version": "4.0.3",
+					"url": "https://drive.uc.cn/s/f08e1fc535a44"
+				},
 				{
 					"name": "流影",
 					"version": "7.1.2",
